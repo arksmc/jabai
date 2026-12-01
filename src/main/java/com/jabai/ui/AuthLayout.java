@@ -82,8 +82,8 @@ public class AuthLayout extends HBox {
     private VBox buildHero() {
     	Node logo = buildLogo();
 
-        Label line1 = new Label("Fresh stock,");
-        Label line2 = new Label("every outlet.");
+        Label line1 = new Label("Sariwang paninda,");
+        Label line2 = new Label("sa lahat ng tindahan.");
         line1.getStyleClass().add("auth-headline");
         line2.getStyleClass().addAll("auth-headline", "auth-headline-accent");
         VBox headline = new VBox(line1, line2);
